@@ -104,7 +104,7 @@ http://(server-ip-address):50000
     * Set device name of usb camera
   * camera_width
     * Set camera picture width
-  * camera_height"
+  * camera_height
     * Set camera picture height
   * camera_fps
     * Set camera capture fps

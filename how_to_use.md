@@ -17,8 +17,8 @@ write this definition and save
 # Client
 
 ## Connect
-Access the IP address of the server in your web browser
-Set a browser bookmark recommended
+* Access the IP address of the server in your web browser
+* Set a browser bookmark recommended
 ```
 http://(server-ip-address):50000
 ```

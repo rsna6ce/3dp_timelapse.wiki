@@ -74,10 +74,55 @@ http://(server-ip-address):50000
   * Remove selected video file
   * Note: Can't get files back after remove
 
-# Settings
+## Settings
 ![image](https://user-images.githubusercontent.com/86136223/212543906-f96cc9c5-4634-419a-8a6c-5232127d2d82.png)
 * Home Button (house icon)
   * Page transition to Menu
 * Reset server button
   * Restart flask server
   * e.g. reset recognition of USB cameras
+
+# Tips
+## USB Camera
+* Recommended spec.
+  * manual focus
+  * Wide angle (100 degrees or more)
+  * Full-HD resolution
+  * c.f. https://amazon.co.jp/dp/B08GPWHBVK/ (This url is as of January 15, 2023.)   
+![image](https://user-images.githubusercontent.com/86136223/212547110-090e6e7c-c929-4315-ad7d-2f212585d386.png)
+
+
+## Configuration of Flask
+* 3dp_timelapse/web_app/web_ui/config.py
+  * DEBUG
+    * set debug mode of flask
+  * FLASK_PORT
+    * set port of flask server
+## Configuration of application
+* 3dp_timelapse/web_app/web_ui/param.json
+  * camera_name
+    * Set device name of usb camera
+  * camera_width
+    * Set camera picture width
+  * camera_height"
+    * Set camera picture height
+  * camera_fps
+    * Set camera capture fps
+  * camera_format
+    * Set camera capture format
+  * capture_dir
+    * Set saving directory of captured frames
+    * If "{DEFAULT}" is set, `3dp_timelapse/web_app/captured/frames/` is used
+  * capture_default_interval_sec
+    * Set the initial interval value displayed on the capture screen
+  * capture_autostop_no_motion_threshold_score
+    * Set threshold for no-motion score
+  * capture_autostop_no_motion_threshold_count
+    * Set the number of times to judge as no-motion auto stop
+  * capture_autostop_first_motion_threshold
+    * Set threshold for first motion detection
+  * video_dir
+    * Set saving directory of encoded mp4 files
+    * If "{DEFAULT}" is set, `3dp_timelapse/web_app/captured/videos/` is used
+  * video_default_frame_rate
+    * Set the initial fps value displayed on the video screen

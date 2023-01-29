@@ -14,6 +14,18 @@ write this definition and save
 @reboot cd (full path of 3dp_timelapse)/web_app && bash (full path of 3dp_timelapse)/web_app/server_run.sh
 ```
 
+## start udp_shutdown tool (optional)
+* Required to use the shutdown PC button.
+
+```
+$ sudo crontab -e
+```
+
+write this definition and save
+```
+@reboot sudo python3 (full path of 3dp_timelapse)/tools/udp_shutdown.py
+```
+
 # Client
 
 ## Connect
@@ -75,12 +87,15 @@ http://(server-ip-address):50000
   * Note: Can't get files back after remove
 
 ## Settings
-![image](https://user-images.githubusercontent.com/86136223/212543906-f96cc9c5-4634-419a-8a6c-5232127d2d82.png)
+![image](https://user-images.githubusercontent.com/86136223/215327198-36af8a57-2ef4-4665-a928-c732e0c40244.png)
 * Home Button (house icon)
   * Page transition to Menu
 * Reset server button
   * Restart flask server
   * e.g. reset recognition of USB cameras
+* Shutdown PC button
+  * Shutdown computer
+  * Need to start udp_shutdown.py with root permission
 
 # Tips
 ## USB Camera
